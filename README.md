@@ -1,64 +1,82 @@
+# Hi, I'm Dario 👋
 
-<h1>Hi, i'm Dario! :boy::v: </h1>
-<hr>
+**IT professional in Cologne: software developer by training, moving into system administration.**
+I like systems that are documented, repeatable and boring in the best way, whether they are a Windows domain or a REST API.
 
-<h3>About me:</h3>
+📍 Cologne, Germany · 🗣️ Portuguese (native), German (business-fluent), English (fluent)
+🔎 **Open to work:** system administration and IT support (1st/2nd level, on-site or hybrid), and full-stack development
 
-<img align="right" src="./assets/computer.png"> 
-<br><br><br><br>
-<ul align="left">
-  <li>For now, learning Java in depth</li>
-  <li>With experience in Javascript Developent</li>
-  <li>I already participated in some technology fairs</li>
-</ul>
-<br><br><br><br><br><br><br><br>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dariooliveirajr&count_private=true&show_icons=true&theme=tokyonight"><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dariooliveirajr&count_private=true&layout=compact&show_icons=true&theme=tokyonight">
-</p>
- 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dariooliveirajr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dariooliveirajr/)
+[![Xing](https://img.shields.io/badge/Xing-Dario_Oliveira-006567?style=flat-square&logo=xing&logoColor=white)](https://www.xing.com/profile/Dario_Oliveira3)
 
+---
 
+## What I work on right now
 
+| | Project | What it is |
+| --- | --- | --- |
+| 🖧 | **[homelab](https://github.com/dariooliveirajr/homelab)** | A Windows Server 2022 lab on Hyper-V that behaves like a company network: Active Directory, DNS, DHCP, Group Policy, file shares, IIS, and a routed connection into my home network. Built with PowerShell, documented with runbooks and ten architecture decision records. |
+| 🤖 | **[civic-report-triage](https://github.com/dariooliveirajr/civic-report-triage)** | A triage assistant for citizen reports to the city of Köln, built on the city's open data. A rules engine sorts reports by urgency, and a RAG component drafts replies from the city's own service pages and cites its sources. A person checks every draft. TypeScript, Fastify, Postgres with pgvector, Docker, GitHub Actions. |
+| 🏠 | **[WG intranet](https://github.com/dariooliveirajr/wg_intranet_netten_von_oben)** | The intranet of my flat share: blog, photos and small apps, with no accounts. Node 22, React 19, SQLite. It runs under IIS in the homelab (native, with health check and rollback) and ships Docker and Kubernetes manifests too. |
 
-### :boy::v: Hi there! 
-***
-<img align="left" src="./assets/books.png"> 
-<p align="right">
-I started in the programming world with 13 years old, thru a Blog for a game. I attendend a technical school whereby I learned the basics of computer science and could put my hands on a lot of projects. In 2019 I developed a system for scheduling appointments for a physical therapy clinic using Node.js, among several back-end and styling libraries, as well as creating a database. I participated in several fairs and workshops that addressed mobile development, integrated systems, artificial intelligence and web development becoming a winner or finalist in some of them. 
-</p>
-<br><br>
-<img align="right" src="./assets/programming.png"> 
-<p align="left">
-I worked in 2020 as Support Analyst managing a vehicle integration system as well as maintaining websites through the company's CMS. In 2021, after a Node.js bootcamp I had the honor of start my carrer as a developer. I worked at a Startup where I could use my knowledge to refactor the main Api from Javascript to Typescript, apply code patterns, develop several features, write a documentation and offcourse, correct bugs.
-</p>
+I am also working through the Coursera courses *System Administration and IT Infrastructure Services* and the *IBM Applied DevOps Engineering* certificate.
 
-### :wrench::computer: Skills
-***
+## Experience
 
-![GitHub all releases](https://img.shields.io/badge/-NodeJS-339933?&style=for-the-badge&logoColor=fff&logo=node.js&logoWidth=25)
+**Full-Stack Developer, Lifestyle Webconsulting GmbH (Aschaffenburg), 2024–2026**
+Symfony/PHP backend, React and Angular frontends in TypeScript, Docker, CI scripts with GitLab CI, Scrum. A rules engine as the main work area. A data-visualisation dashboard for the company's main product, from requirements to delivery. Database indexing and query optimisation, log analysis and 3rd-level support. Everything was built GDPR-compliant, with structured logging (Monolog).
 
-<!-- Languages -->
-![GitHub all releases](https://img.shields.io/badge/-Javascript-F7DF1E?&style=for-the-badge&logoColor=fff&logo=javascript&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-Typescript-3178C6?&style=for-the-badge&logoColor=fff&logo=typescript&logoWidth=25)
+**Training as Fachinformatiker für Anwendungsentwicklung**, completed March 2024, after an internship in application development in 2022.
 
+**Full-Stack Developer, Duotalk (São Paulo), 2021**
+Node.js microservices for real-time chat between social networks and the platform's own system, a Vue.js frontend with Tailwind CSS, WebSockets, MongoDB, AWS. Moved the main API from JavaScript to TypeScript, wrote the documentation and fixed bugs.
 
-<!-- Databases -->
-![GitHub all releases](https://img.shields.io/badge/-MongoDB-47A248?&style=for-the-badge&logoColor=fff&logo=mongodb&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-MySQL-4479A1?&style=for-the-badge&logoColor=fff&logo=mysql&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-PostgreSQL-336791?&style=for-the-badge&logoColor=fff&logo=postgresql&logoWidth=25)
+**Support Analyst, Search Optics (São Paulo), 2020**
+3rd-level support for a vehicle-listing platform used by car dealers across Brazil, including a large dealer group. Linux servers, MySQL, PHP scripts. I fixed data problems that had stayed open before: backup, reset, re-import and correction of broken records. Worked with a team in the USA.
 
-<!-- Others -->
-![GitHub all releases](https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logoColor=fff&logo=linux&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-Git-F05032?&style=for-the-badge&logoColor=fff&logo=git&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-Github-181717?&style=for-the-badge&logoColor=fff&logo=github&logoWidth=25) 
-![GitHub all releases](https://img.shields.io/badge/-NPM-CB3837?&style=for-the-badge&logoColor=fff&logo=npm&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-Yarn-2C8EBB?&style=for-the-badge&logoColor=fff&logo=yarn&logoWidth=25) 
-![GitHub all releases](https://img.shields.io/badge/-Vs%20Code-007ACC?&style=for-the-badge&logoColor=fff&logo=Visual%20Studio%20Code&logoWidth=25)
-![GitHub all releases](https://img.shields.io/badge/-Mocha-8D6748?&style=for-the-badge&logoColor=fff&logo=mocha&logoWidth=25)
+## Skills
 
+**Systems and infrastructure**
 
+![Windows Server](https://img.shields.io/badge/Windows_Server_2022-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square)
+![Group Policy](https://img.shields.io/badge/Group_Policy-0078D4?style=flat-square)
+![DNS and DHCP](https://img.shields.io/badge/DNS_%26_DHCP-0078D4?style=flat-square)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square)
+![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### :bookmark_tabs: Projects
-***
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=dariooliveirajr&repo=nlw04-nodejs&theme=tokyonight&description"><br>
+**Development**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI-assisted development**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_%26_pgvector-336791?style=flat-square)
+
+I use AI in my daily development work and took a long course on bringing it into the whole development process. My rule: I stay the one who decides and I check every output. [civic-report-triage](https://github.com/dariooliveirajr/civic-report-triage) documents how it is built with AI and where I overruled it.
+
+## How I work
+
+- **Write it down.** Decisions go into short records with options and trade-offs, procedures into runbooks, so the next person (or I, in six months) can follow them.
+- **Scripts over clicks.** Whatever I configure twice becomes a script that is safe to run twice.
+- **Proactive and curious.** I keep up with new technologies and visit technology fairs regularly.
+- **Used to international teams.** Portuguese, German and English at work, from Brazil to Germany.
+
+---
+
+*Questions about a project? Open an issue in its repository or write to me on LinkedIn.*
